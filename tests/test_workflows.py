@@ -22,10 +22,10 @@ class WorkflowTest(unittest.TestCase):
         self.assertIn("concurrency:", workflow)
         self.assertIn("timeout-minutes: 30", workflow)
 
-def test_github_action_schedule_runs_daily_at_2330(self):
-    workflow = Path(".github/workflows/friend_circle_lite.yml").read_text(encoding="utf-8")
+    def test_github_action_schedule_runs_daily_at_2330(self):
+        workflow = Path(".github/workflows/friend_circle_lite.yml").read_text(encoding="utf-8")
 
-    self.assertIn('cron: "30 23 * * *"', workflow)
+        self.assertIn('cron: "30 15 * * *"', workflow)
 
 
     def test_github_actions_opt_into_node24_runtime(self):
