@@ -3,6 +3,7 @@ name: Friend Circle Lite
 on:
   schedule:
     - cron: "30 15 * * *"
+  workflow_dispatch:
 
 
 
